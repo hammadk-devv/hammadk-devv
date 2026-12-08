@@ -5,11 +5,23 @@
 <h1 align="center">Hammad Khan</h1>
 
 <p align="center">
-  <strong>Software Engineer</strong>
+  <strong>Software Engineer | Full-Stack & AI Systems</strong>
 </p>
 
 <p align="center">
-Building scalable software with a focus on backend systems, AI infrastructure, and production-ready architecture.
+  Building scalable software with a focus on backend systems, AI infrastructure, and production-ready architecture.
+</p>
+
+<p align="center">
+  <a href="https://hammadk-devv-portfolio.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-View%20Live%20Site-FF5722?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/hammad-khan-a8229a352/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:hammadrx8@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 ---
@@ -20,159 +32,111 @@ I'm a Software Engineer focused on designing reliable software systems that solv
 
 My work spans backend development, AI-powered applications, industrial computer vision, full-stack web development, and intelligent automation. I enjoy building software that is scalable, maintainable, and designed for real-world deployment rather than demonstrations.
 
-I believe great software is built by balancing simplicity, performance, and long-term maintainability.
+> *"Great software is built by balancing simplicity, performance, and long-term maintainability."*
 
 ---
 
-## Featured Projects
+## 🛠️ Core Technologies
 
-| Project | Focus |
-|----------|-------|
-| **TexVision-Pro** | Industrial computer vision platform for automated fabric defect detection using YOLOv8 and Raspberry Pi 5. |
-| **Cadence Mart** | Production-style full-stack e-commerce platform built with the MERN stack. |
-| **AI Infrastructure Gateway** | Multi-model LLM gateway for unified AI orchestration and backend integration. |
-| **Portfolio** | Interactive engineering portfolio showcasing projects, architecture, and technical work. |
-
----
-
-## Core Technologies
-
-<table>
-<tr>
-<td>
-
-### Languages
-
-- Python
-- JavaScript
-- SQL
-- C++
-
-</td>
-
-<td>
-
-### Backend
-
-- Flask
-- Node.js
-- Express.js
-- REST APIs
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-### AI & Computer Vision
-
-- YOLOv8
-- OpenCV
-- TensorFlow
-- LangChain
-
-</td>
-
-<td>
-
-### Databases & Tools
-
-- MongoDB
-- SQLite
-- MySQL
-- Git
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
 ---
 
-## Current Focus
-
-- Building production-ready backend systems
-- Exploring AI infrastructure and distributed systems
-- Developing intelligent software for real-world applications
-- Open to Software Engineering opportunities
-
----
-
-## Featured Products
+## 🌟 Featured Projects
 
 <table>
 <tr>
 <td align="center" width="50%">
 
 <a href="https://github.com/hammadk-devv/TexVision-Pro">
-
-<img src="./assets/featured/texvision.png">
-
+  <img src="./assets/featured/texvision.png" alt="TexVision" width="100%">
 </a>
 
 ### TexVision-Pro
-
-Industrial Computer Vision Platform
+**Industrial Computer Vision Platform**
+<br>
+<code>YOLOv8</code> <code>Raspberry Pi 5</code> <code>OpenCV</code>
 
 </td>
-
 <td align="center" width="50%">
 
 <a href="https://github.com/hammadk-devv/cadence-mart">
-
-<img src="./assets/featured/cadence-mart.png">
-
+  <img src="./assets/featured/cadence-mart.png" alt="Cadence Mart" width="100%">
 </a>
 
 ### Cadence Mart
-
-Production MERN E-Commerce Platform
+**Production MERN E-Commerce Platform**
+<br>
+<code>MongoDB</code> <code>Express</code> <code>React</code>
 
 </td>
-
 </tr>
-
 <tr>
-
 <td align="center">
 
 <a href="https://github.com/hammadk-devv/AI-Infrastructure-MultiModel-LLM-Gateway">
-
-<img src="./assets/featured/ai-gateway.png">
-
+  <img src="./assets/featured/ai-gateway.png" alt="AI Gateway" width="100%">
 </a>
 
 ### AI Infrastructure Gateway
-
-Multi-Model LLM Platform
+**Multi-Model LLM Platform**
+<br>
+<code>Python</code> <code>FastAPI</code> <code>LangChain</code>
 
 </td>
-
 <td align="center">
 
 <a href="https://github.com/hammadk-devv/portfolio">
-
-<img src="./assets/featured/portfolio.png">
-
+  <img src="./assets/featured/portfolio.png" alt="Portfolio" width="100%">
 </a>
 
 ### Portfolio
-
-Software Engineering Portfolio
+**Software Engineering Portfolio**
+<br>
+<code>React</code> <code>Vite</code> <code>Tailwind</code>
 
 </td>
-
 </tr>
-
 </table>
+
 ---
 
-## Connect
+## 📊 GitHub Analytics
 
-<p align="left">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hammadk-devv&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&text_color=c9d1d9&icon_color=FF5722" alt="GitHub Stats" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hammadk-devv&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&text_color=c9d1d9" alt="Top Languages" height="180" />
+</p>
 
-<a href="https://github.com/hammadk-devv">GitHub</a> •
-<a href="https://www.linkedin.com/in/hammad-khan-a8229a352/">LinkedIn</a> •
-<a href="mailto:hammadrx8@gmail.com">Email</a>
+---
 
+## 🎯 Current Focus
+
+- 🚀 Building production-ready backend systems & AI integrations
+- 🧠 Exploring AI infrastructure and distributed systems
+- 💡 Developing intelligent software for real-world applications
+- 🤝 Open to Software Engineering opportunities & collaborations
+
+---
+
+<p align="center">
+  <i>Let's build something great together.</i>
 </p>
