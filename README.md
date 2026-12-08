@@ -126,6 +126,11 @@ My work spans backend development, AI-powered applications, industrial computer 
   <img src="https://github-readme-stats-murex-three-94.vercel.app/api/top-langs/?username=hammadk-devv&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&text_color=c9d1d9&v=2" alt="Top Languages" height="180" />
 </p>
 
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hammadk-devv/hammadk-devv/output/github-snake-dark.svg" alt="Snake animation" />
+</p>
 ---
 
 ## 🎯 Current Focus
