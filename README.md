@@ -122,7 +122,7 @@ My work spans backend development, AI-powered applications, industrial computer 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats-murex-three-94.vercel.app/api?username=hammadk-devv&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&text_color=c9d1d9&icon_color=FF5722&v=2" alt="GitHub Stats" height="180" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hammadk-devv&theme=radical&hide_border=true&background=0D1117&stroke=FF5722&ring=FF5722&fire=FF5722&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9" alt="GitHub Streak" height="180" />
   <img src="https://github-readme-stats-murex-three-94.vercel.app/api/top-langs/?username=hammadk-devv&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&text_color=c9d1d9&v=2" alt="Top Languages" height="180" />
 </p>
 
