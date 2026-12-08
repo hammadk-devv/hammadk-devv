@@ -122,8 +122,8 @@ My work spans backend development, AI-powered applications, industrial computer 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hammadk-devv&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&text_color=c9d1d9&icon_color=FF5722" alt="GitHub Stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hammadk-devv&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&text_color=c9d1d9" alt="Top Languages" height="180" />
+  <img src="https://YOUR-VERCEL-DOMAIN.vercel.app/api?username=hammadk-devv&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&text_color=c9d1d9&icon_color=FF5722" alt="GitHub Stats" height="180" />
+  <img src="https://YOUR-VERCEL-DOMAIN.vercel.app/api/top-langs/?username=hammadk-devv&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&text_color=c9d1d9" alt="Top Languages" height="180" />
 </p>
 
 ---
