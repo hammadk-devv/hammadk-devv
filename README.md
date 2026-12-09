@@ -131,7 +131,6 @@ My work spans backend development, AI-powered applications, industrial computer 
 <p align="center">
   <img src="https://raw.githubusercontent.com/hammadk-devv/hammadk-devv/output/github-snake-dark.svg" alt="Snake animation" />
 </p>
----
 
 ## 🎯 Current Focus
 
